@@ -1,0 +1,42 @@
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/Service/DoctorDTO.swift":
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorDTO.o"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorDTO.swiftconstvalues"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorDTO.swiftdeps"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorDTO.d"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorDTO.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/Service/PasswordService.swift":
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/PasswordService.d"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/PasswordService.dia"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/PasswordService.o"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/PasswordService.swiftconstvalues"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/PasswordService.swiftdeps"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/Service/DoctorsAPI.swift":
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorsAPI.swiftconstvalues"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorsAPI.o"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorsAPI.d"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorsAPI.swiftdeps"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorsAPI.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/ToDoList/ToDo.swift":
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDo.o"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDo.swiftdeps"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDo.d"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDo.swiftconstvalues"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDo.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/ToDoList/ToDoCell.swift":
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoCell.swiftconstvalues"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoCell.d"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoCell.swiftdeps"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoCell.o"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoCell.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/Service/ImageLoader.swift":
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ImageLoader.o"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ImageLoader.d"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ImageLoader.swiftdeps"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ImageLoader.dia"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ImageLoader.swiftconstvalues"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/Service/NotificationPrefs.swift":
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/NotificationPrefs.dia"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/NotificationPrefs.d"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/NotificationPrefs.swiftconstvalues"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/NotificationPrefs.swiftdeps"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/NotificationPrefs.o"

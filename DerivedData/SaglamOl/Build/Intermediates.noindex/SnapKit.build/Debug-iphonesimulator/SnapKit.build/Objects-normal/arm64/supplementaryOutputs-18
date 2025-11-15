@@ -1,0 +1,18 @@
+"/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/SnapKit/Sources/Debugging.swift":
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/Debugging.o"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/Debugging.d"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/Debugging.swiftconstvalues"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/Debugging.swiftdeps"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/Debugging.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/SnapKit/Sources/LayoutConstraint.swift":
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/LayoutConstraint.swiftdeps"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/LayoutConstraint.o"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/LayoutConstraint.dia"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/LayoutConstraint.swiftconstvalues"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/LayoutConstraint.d"
+"/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/SnapKit/Sources/ConstraintViewDSL.swift":
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintViewDSL.d"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintViewDSL.swiftdeps"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintViewDSL.swiftconstvalues"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintViewDSL.dia"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintViewDSL.o"

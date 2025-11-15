@@ -1,0 +1,18 @@
+"/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/SnapKit/Sources/ConstraintInsetTarget.swift":
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintInsetTarget.dia"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintInsetTarget.d"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintInsetTarget.swiftdeps"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintInsetTarget.o"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintInsetTarget.swiftconstvalues"
+"/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/SnapKit/Sources/ConstraintDirectionalInsets.swift":
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintDirectionalInsets.swiftconstvalues"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintDirectionalInsets.d"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintDirectionalInsets.dia"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintDirectionalInsets.swiftdeps"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintDirectionalInsets.o"
+"/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/SnapKit/Sources/ConstraintInsets.swift":
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintInsets.o"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintInsets.swiftconstvalues"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintInsets.swiftdeps"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintInsets.d"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SnapKit.build/Debug-iphonesimulator/SnapKit.build/Objects-normal/arm64/ConstraintInsets.dia"

@@ -1,0 +1,30 @@
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/FavoritesViewController.swift":
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/FavoritesViewController.swiftconstvalues"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/FavoritesViewController.o"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/FavoritesViewController.d"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/FavoritesViewController.swiftdeps"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/FavoritesViewController.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/Views/SettingsHeaderView.swift":
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SettingsHeaderView.d"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SettingsHeaderView.swiftconstvalues"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SettingsHeaderView.o"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SettingsHeaderView.swiftdeps"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SettingsHeaderView.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/EditProfileViewController.swift":
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/EditProfileViewController.d"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/EditProfileViewController.swiftdeps"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/EditProfileViewController.dia"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/EditProfileViewController.o"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/EditProfileViewController.swiftconstvalues"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/DoctorsViewController.swift":
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorsViewController.d"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorsViewController.o"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorsViewController.dia"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorsViewController.swiftdeps"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorsViewController.swiftconstvalues"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/DoctorInfoViewController.swift":
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorInfoViewController.d"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorInfoViewController.o"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorInfoViewController.swiftconstvalues"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorInfoViewController.dia"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorInfoViewController.swiftdeps"

@@ -1,0 +1,36 @@
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/AppDelegate.swift":
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/AppDelegate.o"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/AppDelegate.d"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/AppDelegate.swiftconstvalues"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/AppDelegate.swiftdeps"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/AppDelegate.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/SettingsViewController.swift":
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SettingsViewController.o"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SettingsViewController.d"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SettingsViewController.dia"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SettingsViewController.swiftdeps"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SettingsViewController.swiftconstvalues"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/SignUpViewController.swift":
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SignUpViewController.swiftconstvalues"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SignUpViewController.dia"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SignUpViewController.swiftdeps"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SignUpViewController.o"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SignUpViewController.d"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/MainTabBarController.swift":
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/MainTabBarController.swiftdeps"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/MainTabBarController.dia"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/MainTabBarController.d"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/MainTabBarController.o"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/MainTabBarController.swiftconstvalues"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/SceneDelegate.swift":
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SceneDelegate.o"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SceneDelegate.swiftdeps"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SceneDelegate.swiftconstvalues"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SceneDelegate.d"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/SceneDelegate.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/DerivedSources/GeneratedAssetSymbols.swift":
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/GeneratedAssetSymbols.dia"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/GeneratedAssetSymbols.d"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues"

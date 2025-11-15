@@ -1,0 +1,30 @@
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/ToDoList/ToDoListViewController.swift":
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoListViewController.o"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoListViewController.swiftdeps"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoListViewController.swiftconstvalues"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoListViewController.d"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoListViewController.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/ToDoList/ToDoCell.swift":
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoCell.swiftdeps"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoCell.d"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoCell.swiftconstvalues"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoCell.o"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoCell.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/ToDoList/ToDoListViewModel.swift":
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoListViewModel.d"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoListViewModel.swiftconstvalues"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoListViewModel.swiftdeps"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoListViewModel.o"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoListViewModel.dia"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/ViewModel/DoctorInfoViewModel.swift":
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorInfoViewModel.dia"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorInfoViewModel.o"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorInfoViewModel.swiftconstvalues"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorInfoViewModel.d"
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/DoctorInfoViewModel.swiftdeps"
+"/Users/iradabakirli/Downloads/SaglamOl/SaglamOl/Modules/ToDoList/ToDoStore.swift":
+  swift-dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoStore.swiftdeps"
+  dependencies: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoStore.d"
+  diagnostics: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoStore.dia"
+  object: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoStore.o"
+  const-values: "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex/SaglamOl.build/Debug-iphonesimulator/SaglamOl.build/Objects-normal/arm64/ToDoStore.swiftconstvalues"

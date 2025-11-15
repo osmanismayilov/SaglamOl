@@ -1,0 +1,60 @@
+{
+  "buildCommand" : {
+    "command" : "prepareForIndexing",
+    "enableIndexBuildArena" : true,
+    "targets" : null
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "31379a5bf8055cd8fb29ad96d02bb11f4b74c1f8518406a5df2cabdaf2fc0a57"
+    }
+  ],
+  "containerPath" : "/Users/iradabakirli/Downloads/SaglamOl/SaglamOl.xcodeproj",
+  "continueBuildingAfterErrors" : true,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "indexbuild",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "platform" : "iphonesimulator",
+      "sdk" : "iphonesimulator18.2",
+      "sdkVariant" : "iphonesimulator",
+      "supportedArchitectures" : [
+        "arm64",
+        "x86_64"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Index.noindex/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Index.noindex/Build/Products",
+      "derivedDataPath" : "/Users/iradabakirli/Downloads/SaglamOl/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Index.noindex/PrecompiledHeaders",
+      "indexRegularBuildIntermediatesPath" : "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Intermediates.noindex",
+      "indexRegularBuildProductsPath" : "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Build/Products",
+      "pchPath" : "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Index.noindex/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "qos" : "default",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

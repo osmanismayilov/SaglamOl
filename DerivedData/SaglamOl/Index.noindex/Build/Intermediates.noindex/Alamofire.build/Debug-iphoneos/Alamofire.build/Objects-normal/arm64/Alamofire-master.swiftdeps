@@ -1,0 +1,73 @@
+version: "Apple Swift version 6.0.3 (swiftlang-6.0.3.1.10 clang-1600.0.30.1)"
+options: "a3c5c3d54bb0d9fe5b462d1efe3832823227fd4c4cd7b873ad7ce0d2e5a24b5e"
+build_start_time: [1761944277, 673471000]
+build_end_time: [1761944280, 236377000]
+inputs:
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/Index.noindex/Build/Intermediates.noindex/Alamofire.build/Debug-iphoneos/Alamofire.build/DerivedSources/resource_bundle_accessor.swift"
+  : [1761944277, 596943804]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Alamofire.swift": [1761944270, 853176297]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/AFError.swift": [1761944270, 853488630]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/DataRequest.swift": [1761944270, 853694505]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/DataStreamRequest.swift"
+  : [1761944270, 853820589]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/DownloadRequest.swift": [1761944270, 853999131]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/HTTPHeaders.swift": [1761944270, 854213465]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/HTTPMethod.swift": [1761944270, 854402131]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/Notifications.swift": [1761944270, 854576340]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/ParameterEncoder.swift"
+  : [1761944270, 854766590]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/ParameterEncoding.swift"
+  : [1761944270, 854974465]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/Protected.swift": [1761944270, 855265341]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/Request.swift": [1761944270, 855462591]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/RequestTaskMap.swift": [1761944270, 855801550]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/Response.swift": [1761944270, 856010800]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/Session.swift": [1761944270, 856241217]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/SessionDelegate.swift": [1761944270, 856410592]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/URLConvertible+URLRequestConvertible.swift"
+  : [1761944270, 856654509]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/UploadRequest.swift": [1761944270, 856878884]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Core/WebSocketRequest.swift"
+  : [1761944270, 857072759]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Extensions/DispatchQueue+Alamofire.swift"
+  : [1761944270, 857362676]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Extensions/OperationQueue+Alamofire.swift"
+  : [1761944270, 857640927]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Extensions/Result+Alamofire.swift"
+  : [1761944270, 857898635]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Extensions/StringEncoding+Alamofire.swift"
+  : [1761944270, 858095427]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Extensions/URLRequest+Alamofire.swift"
+  : [1761944270, 858274969]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Extensions/URLSessionConfiguration+Alamofire.swift"
+  : [1761944270, 858426261]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/AlamofireExtended.swift"
+  : [1761944270, 858632511]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/AuthenticationInterceptor.swift"
+  : [1761944270, 858764553]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/CachedResponseHandler.swift"
+  : [1761944270, 858935637]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/Combine.swift": [1761944270, 859094387]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/Concurrency.swift": [1761944270, 859274220]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/EventMonitor.swift"
+  : [1761944270, 859435554]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/MultipartFormData.swift"
+  : [1761944270, 859595596]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/MultipartUpload.swift"
+  : [1761944270, 859822471]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/NetworkReachabilityManager.swift"
+  : [1761944270, 860011263]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/RedirectHandler.swift"
+  : [1761944270, 860167555]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/RequestCompression.swift"
+  : [1761944270, 860337055]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/RequestInterceptor.swift"
+  : [1761944270, 860506972]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/ResponseSerialization.swift"
+  : [1761944270, 860679847]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/RetryPolicy.swift": [1761944270, 860865514]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/ServerTrustEvaluation.swift"
+  : [1761944270, 861087764]
+  ? "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/URLEncodedFormEncoder.swift"
+  : [1761944270, 861302056]
+  "/Users/iradabakirli/Downloads/SaglamOl/DerivedData/SaglamOl/SourcePackages/checkouts/Alamofire/Source/Features/Validation.swift": [1761944270, 861516931]

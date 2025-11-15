@@ -1,0 +1,66 @@
+[
+  {
+    "id": "dr-alexander-bennett",
+    "name": "Dr. Alexander Bennett, Ph.D.",
+    "specialization": "Dermato-Genetics",
+    "profile": "Dermatologist focusing on the genetic basis of skin disorders and personalized treatment strategies.",
+    "careerPath": "Completed dermatology residency at UCSF and a Ph.D. in Human Genetics; led multiple clinical trials on acne genomics.",
+    "highlights": "Published 40+ peer-reviewed papers; advisor to two biotech startups on gene-expression biomarkers.",
+    "imageUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987"
+  },
+  {
+    "id": "dr-maya-sharma",
+    "name": "Dr. Maya Sharma, MD",
+    "specialization": "Endocrinology",
+    "profile": "Endocrinologist specializing in hormonal imbalances affecting metabolic health and women’s health.",
+    "careerPath": "Trained at AIIMS and Mayo Clinic; built an interdisciplinary clinic for complex endocrine cases.",
+    "highlights": "Developed a lifestyle protocol adopted by 20+ clinics; keynote speaker at global endocrine forums.",
+    "imageUrl": "https://plus.unsplash.com/premium_photo-1661580574627-9211124e5c3f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987"
+  },
+  {
+    "id": "dr-luca-ricci",
+    "name": "Dr. Luca Ricci, DDS, MSc",
+    "specialization": "Maxillofacial Surgery",
+    "profile": "Oral and maxillofacial surgeon focused on reconstructive surgery and facial trauma.",
+    "careerPath": "Residency at Sapienza University; fellowship in craniofacial reconstruction in Zurich.",
+    "highlights": "Pioneer of minimally invasive TMJ techniques; authored a best-selling surgical atlas.",
+    "imageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2070"
+  },
+  {
+    "id": "dr-sofia-ivanova",
+    "name": "Dr. Sofia Ivanova, MD, PhD",
+    "specialization": "Cardiology",
+    "profile": "Interventional cardiologist with expertise in coronary artery disease and preventive cardiology.",
+    "careerPath": "Cardiology fellowship at Karolinska; led a prevention program reducing readmissions by 25%.",
+    "highlights": "Holds patents in stent coating technology; ESC Young Investigator Award recipient.",
+    "imageUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2070"
+  },
+  {
+    "id": "dr-ethan-park",
+    "name": "Dr. Ethan Park, MD",
+    "specialization": "Sports Medicine & Orthopedics",
+    "profile": "Orthopedic surgeon focusing on arthroscopic procedures and athlete injury recovery.",
+    "careerPath": "Residency at Johns Hopkins; team physician for a premier league football club.",
+    "highlights": "Created a return-to-play algorithm widely used by pro teams; frequent media contributor.",
+    "imageUrl": "https://plus.unsplash.com/premium_photo-1661764878654-3d0fc2eefcca?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987"
+  },
+  {
+    "id": "dr-lina-haddad",
+    "name": "Dr. Lina Haddad, MD",
+    "specialization": "Pediatrics & Neonatology",
+    "profile": "Neonatologist dedicated to improving outcomes for premature and high-risk newborns.",
+    "careerPath": "Fellowship at Great Ormond Street Hospital; established a family-centered NICU program.",
+    "highlights": "Led multicenter study on noninvasive ventilation; humanitarian missions across MENA.",
+    "imageUrl": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987"
+  },
+  {
+    "id": "dr-kenji-tanaka",
+    "name": "Dr. Kenji Tanaka, MD, MPH",
+    "specialization": "Neurology",
+    "profile": "Neurologist focusing on movement disorders and neurorehabilitation technologies.",
+    "careerPath": "Residency at University of Tokyo; MPH at Harvard with research in wearable neuro-sensors.",
+    "highlights": "Co-founded a startup for tremor tracking; published guidelines on Parkinson’s care pathways.",
+    "imageUrl": "https://images.unsplash.com/photo-1712215544003-af10130f8eb3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987"
+  }
+]
+
